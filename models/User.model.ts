@@ -18,8 +18,6 @@ const messageSchema: Schema<Message>=new Schema({
     }
 }) 
 
-
-
 export interface User extends Document{
     username:string,
     email:string,
@@ -76,4 +74,13 @@ const userSchema: Schema<User>=new Schema({
 const UserModel=mongoose.models.User as mongoose.Model<User>||mongoose.model<User>("User",userSchema);
 
 
-export default UserModel;
+
+const MessageModel=mongoose.models.Message as mongoose.Model<Message>||mongoose.model<Message>("Message",messageSchema);
+
+
+
+
+
+
+export default  UserModel
+   
