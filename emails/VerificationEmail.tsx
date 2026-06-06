@@ -6,7 +6,7 @@ interface VerificationEmailProps{
     username:string,
     otp:string
 }
-
+ 
 export function VerificationEmail({username,otp}:VerificationEmailProps) {
  
 

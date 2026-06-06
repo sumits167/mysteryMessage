@@ -6,7 +6,7 @@ declare module "next-auth" {
         isVerified?:boolean,
         isAccceptingMessages?:boolean,
         username?:string
-    },
+    }
     interface Session{
         user:{
             _id?:string,

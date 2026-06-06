@@ -53,7 +53,7 @@ export async function POST(request:NextRequest){
         expiryDate.setHours(expiryDate.getHours()+1);
 
         const newUser=new UserModel({
-             username,
+                username,
                 email,
                 password:hashedPassword,
                 verifyCode:verifyCode,
