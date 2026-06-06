@@ -1,5 +1,5 @@
 import { getServerSession } from "next-auth";
-import { authOptions } from "../sign-up/auth/[...nextauth]/options";
+import { authOptions } from "../auth/[...nextauth]/options";
 import dbConnect from "@/lib/dbConnect";
 import UserModel, { Message } from "@/models/User.model";
 // import MessageModel from "@/models/User.model";
