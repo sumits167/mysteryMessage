@@ -10,7 +10,7 @@ import mongoose from "mongoose";
 
 
 // export async function DELETE(request:Request){
-export async function DELETE(request:Request,{params}:{params:{messageid:string}}){
+export async function DELETE(request:Request,{params}:{params:Promise<{messageid:string}>}){
 
 
     // const para= params;
