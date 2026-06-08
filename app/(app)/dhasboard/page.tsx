@@ -43,6 +43,7 @@ function page() {
   const [isLOading,setIsLoading]=useState(false);
   const [isSwitchLOading,setIsWitchLoading]=useState(false);
   const [isDeleteDialogOpen,setIsDialogOpen]=useState(false);
+  const [baseUrl,setBaseUrl]=useState("");
 
 
   const handleDeleteMessage=async(messageId:string)=>{
@@ -157,9 +158,17 @@ function page() {
   const username=user?.username;
  
   //Todo:Do More Research 
-  const basUrl=`${window.location.protocol}//${window.location.host}`;
 
-  const profilrUrl=`${basUrl}/u/${username}`;
+
+  useEffect(()=>{
+
+      const basUrl=`${window.location.protocol}//${window.location.host}`;
+      setBaseUrl(basUrl);
+
+  },[])
+
+
+  const profilrUrl=`${baseUrl}/u/${username}`;
 
 
   const copyToClipBoard=()=>{
