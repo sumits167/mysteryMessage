@@ -79,7 +79,7 @@ function page() {
 
      console.log("acceptMessages Res : ",res);
 
-     setValue("acceptMessages",res?.data?.isAccecptingMessages);
+     setValue("acceptMessages",res?.data?.isAccecptingMessages||false);
 
 
 
