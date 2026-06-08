@@ -5,13 +5,50 @@ import UserModel, { Message } from "@/models/User.model";
 // import MessageModel from "@/models/User.model";
 import { User } from "next-auth";
 import mongoose, { mongo } from "mongoose";
+import {z} from "zod";
+import { usernameValidation } from "@/schemas/signUpSchema";
 
+const UsernameQuerySchema=z.object(
+    {
+        username:usernameValidation
+    }
+)
 
 
 export async function POST(request:Request){
     await dbConnect();
 
+
+    // const {searchParams}=new URL(request.url);
+
+    // const queryParam={
+    //     username:searchParams.get("username")
+    // }
+
+    // const result=UsernameQuerySchema.safeParse(queryParam);
+
+    //    if(!result.success){
+    //         const usernameErrors=result.error.format().username?._errors||[];
+    //           return Response.json(
+    //         {
+    //             success:false,
+    //             message:usernameErrors?.length>0?usernameErrors.join(", "):"Invalid query parameters",
+
+    //         },
+    //         {
+    //             status:400
+    //         }
+        
+    //     )
+    //     }
+
+
+    //    const {username}=result.data;
+
+
     const {username,content}=await request.json();
+
+
 
     try {
         const user=await UserModel.findOne({username});

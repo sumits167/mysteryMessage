@@ -11,6 +11,10 @@ export async function middleware(request: NextRequest) {
   const token=await getToken({req:request});
   const url=request.nextUrl;
 
+  console.log("token : ",token);
+  console.log("url : ",url);
+
+
   if(token&&
     (
       url.pathname.startsWith("/sign-in")||
@@ -41,6 +45,7 @@ export const config = {
     "/sign-in",
     "/sign-up",
     "/verify/:path*",
-    "/dhasboard/:path*"
+    "/dhasboard/:path*",
+    
   ]
 }

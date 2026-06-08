@@ -26,12 +26,12 @@ export async function POST(request:Request){
     }
 
     const userId=user._id;
-    const {acceptMEssages}=await request.json();
+    const {acceptMessages}=await request.json();
 
     try {
       const updatedUser= await UserModel.findByIdAndUpdate(userId,
             {
-            isAcceptedMesaage:acceptMEssages
+            isAcceptedMesaage:acceptMessages
         },
         {new:true}
     );
@@ -105,6 +105,7 @@ export async function GET(request:Request){
     }
 
     const userId=user._id;
+
 
   try {
       const foundUser=await UserModel.findById(userId);

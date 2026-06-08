@@ -1,0 +1,17 @@
+[
+    {
+        "title":"Message From User1234",
+        "content":"Hello, how are you doing today?",
+        "received_at":"2024-06-01T10:00:00Z"
+    },
+    {
+        "title":"Message From User5678",
+        "content":"Don't forget about the meeting tomorrow at 2 PM.",
+        "received_at":"2024-06-01T11:30:00Z"
+    },
+    {
+        "title":"Message From User9101",
+        "content":"Can you please review the document I sent you?",
+        "received_at":"2024-06-01T12:45:00Z"
+    }
+]
